@@ -1,9 +1,9 @@
 /* Dictionnaire unique FR / EN / ZH. Noms propres (PokéTactics, Escape from the Lab, Ko-fi) non traduits. */
 const I18N = {
   fr: {
-    title: 'Thitouzg — développeur de jeux indépendant',
-    desc: 'Thitouzg — développeur de jeux vidéo indépendant (solo game dev).',
-    tag: 'DÉVELOPPEUR DE JEUX SOLO',
+    title: 'Thitouzg — dev',
+    desc: 'Thitouzg — dev',
+    tag: 'DEV',
     links: 'Mes liens', pp: 'Photo de profil', ppTitle: 'clique !',
     works: 'MES PROJETS',
     ptDesc: 'Auto battler PvP façon TFT, directement dans ton navigateur.',
