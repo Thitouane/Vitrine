@@ -34,7 +34,6 @@ body{background:var(--bg);color:var(--txt);font-family:var(--mono);font-size:22p
 ::selection{background:var(--g);color:#000}
 a{color:inherit;text-decoration:none}
 canvas,img{image-rendering:pixelated}
-.glow{text-shadow:0 0 1px #fff,0 0 6px var(--c)}
 
 /* ===== fond : motif Φ qui dérive + halo ===== */
 .bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
@@ -79,7 +78,6 @@ canvas,img{image-rendering:pixelated}
 .logo.glitch::before{opacity:.85;animation:g1 .3s steps(2) 1}.logo.glitch::after{opacity:.85;animation:g2 .3s steps(2) 1}
 @keyframes g1{0%{transform:translate(-4px,2px);clip-path:inset(12% 0 58% 0)}50%{transform:translate(5px,-2px);clip-path:inset(56% 0 10% 0)}100%{transform:none;clip-path:inset(0)}}
 @keyframes g2{0%{transform:translate(4px,-2px);clip-path:inset(60% 0 8% 0)}50%{transform:translate(-5px,2px);clip-path:inset(8% 0 62% 0)}100%{transform:none;clip-path:inset(0)}}
-@keyframes spin{to{transform:rotate(360deg)}}
 .tag{margin:12px 0 20px;font-family:var(--px);font-size:clamp(10px,1.1vw,13px);letter-spacing:.12em;color:var(--c);text-shadow:0 0 6px var(--c)}
 .tag i{display:inline-block;width:.7em;height:1.05em;background:var(--c);vertical-align:-.2em;margin-left:4px;animation:cur 1s steps(1) infinite;box-shadow:0 0 6px var(--c)}
 @media(max-width:720px){.card{flex-direction:column;text-align:center;-webkit-mask-image:none;mask-image:none;border:1px solid rgba(var(--g-rgb),.4)}.links{justify-content:center}}
@@ -105,16 +103,11 @@ main{width:min(1100px,100%);display:flex;flex-direction:column;gap:30px}
 .label em{font-style:normal;color:var(--dim)}
 
 /* ===== profil ===== */
-.prof{display:flex;align-items:center;gap:16px}
 .pp{flex:none;position:relative;width:clamp(120px,14vw,170px);height:clamp(120px,14vw,170px);cursor:pointer;-webkit-tap-highlight-color:transparent;margin:18px}
 .pp #viz{position:absolute;left:50%;top:50%;width:170%;height:170%;transform:translate(-50%,-50%);pointer-events:none}
 .pp #pp{position:relative;width:100%;height:100%;border-radius:50%;display:block;box-shadow:0 0 0 2px var(--g),0 0 18px rgba(var(--g-rgb),.5);transition:transform .08s}
 .pp.kick #pp{transform:scale(1.05)}
 .pp::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.2) 0 2px,transparent 2px 4px)}
-.who h1{font-family:var(--px);font-weight:400;font-size:13px;color:#fff;margin-bottom:10px}
-.who p{font-family:var(--px);font-size:9px;color:var(--c);letter-spacing:.06em;line-height:1.6}
-.who p i{display:inline-block;width:.7em;height:1.05em;background:var(--c);vertical-align:-.2em;margin-left:3px;animation:cur 1s steps(1) infinite;box-shadow:0 0 6px var(--c)}
-.status{display:flex;align-items:center;gap:7px;margin-top:10px;font-size:18px;color:var(--dim)}
 .led{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 8px var(--g);animation:blink 2.2s infinite}
 @keyframes cur{50%{opacity:0}}
 @keyframes blink{0%,88%,100%{opacity:1}94%{opacity:.25}}
@@ -175,7 +168,7 @@ main{width:min(1100px,100%);display:flex;flex-direction:column;gap:30px}
 
 footer{font-family:var(--px);font-size:8px;color:var(--dim);letter-spacing:.14em}
 
-@media(max-width:720px){body{font-size:20px}.hero{height:150px}}
+@media(max-width:720px){body{font-size:20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <script src="./i18n.js"></script>
